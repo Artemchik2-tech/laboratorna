@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Сайт-візитка — Артем</title>
+  <style>
+    body { font-family: Arial, sans-serif; background:#f2f2f2; margin:0; padding:20px; }
+    .container { max-width:800px; margin:0 auto; background:#fff; padding:20px; border-radius:10px; }
+    .center { text-align:center; }
+    img.profile { width:200px; border-radius:10px; object-fit:cover; margin:15px 0; border:3px solid #ccc; }
+    h1,h2 { color:#333; margin:8px 0; }
+    ul { padding-left:20px; }
+    footer { text-align:center; color:#666; margin-top:20px; font-size:14px; }
+    a { color: #1a73e8; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1 class="center">Привіт — я Артем</h1>
+
+    <div class="center">
+      <!-- Фото хлопчика -->
+      <img src="хлопчик.png" alt="Фото" class="profile">
+    </div>
+
+    <p class="center">Я навчаюся у коледжі, вивчаю графічний дизайн. Це мій простий сайт-візитка 🙂</p>
+
+    <hr>
+
+    <h2>Про мене</h2>
+    <p>Мені подобається створювати дизайни — працюю у Photoshop та Illustrator, вчуся Figma.</p>
+
+    <h2>Навички</h2>
+    <ul>
+      <li>Photoshop — базово</li>
+      <li>Illustrator — в процесі</li>
+      <li>Figma — початківець</li>
+    </ul>
+
+    <h2>Освіта</h2>
+    <p>Закарпатський лісотехнічний фаховий коледж — графічний дизайн.</p>
+
+    <h2>Контакти</h2>
+    <p>Email: <a href="mailto:student@example.com">student@example.com</a></p>
+    <p>Телефон: <a href="tel:+380123456789">+380123456789</a></p>
+
+    <footer>© <span id="y"></span> Артем — зроблено як домашнє завдання</footer>
+  </div>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
